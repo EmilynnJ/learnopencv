@@ -10,7 +10,7 @@ open3d
 visu3d
 pyspng
 
-lightning==2.0.0
+lightning==2.6.6
 omegaconf==2.3.0
 jaxtyping
 typeguard
